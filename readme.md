@@ -5,7 +5,7 @@
 ### Engineering the next chapter of exploration.
 
 <a href="https://www.saturnaero.space">
-  <img src="https://cdn.discordapp.com/attachments/966045707637260388/1529797986245414922/SATURNAEROSPACE_LOGOUPDATED.png?ex=6a633ee6&is=6a61ed66&hm=13751b5030ecfc859bc96c4e32e393bbab88de8dfdd5f590580bbb2ddfe14ae9" alt="Saturn Aerospace logo" width="320">
+  <img src="https://cdn.discordapp.com/attachments/966045707637260388/1529798881586581574/Screenshot_8.png?ex=6a633fbb&is=6a61ee3b&hm=1f4c60dfc0695112f0e2d7cd1b168ddbc805884e4ee3d9b253fb42f346aba88a&" alt="Saturn Aerospace logo" width="320">
 </a>
 
 <p>
