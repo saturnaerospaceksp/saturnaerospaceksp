@@ -9,9 +9,9 @@
 </a>
 
 <p>
-  <a href="https://www.saturnaero.space">Website</a> ·
-  <a href="https://twitter.com/SaturnAerospace">Twitter</a> ·
-  <a href="https://discord.gg/v4NT7Eck83">Discord</a>
+  <a href="https://www.saturnksp.com">Website</a> ·
+  <a href="https://twitter.com/SaturnKSP">Twitter</a> ·
+  <a href="(https://discord.gg/NjNxt26v7y)">Discord</a>
 </p>
 
 </div>
@@ -33,14 +33,6 @@ Each vehicle has been designed to perform - powering every mission, whatever the
 
 Follow us for more updates and information!
 
-## Mission control
-
-| Destination | Link |
-| --- | --- |
-| 🌐 Website | [saturnaero.space](https://www.saturnaero.space) |
-| 𝕏 Twitter | [@SaturnAerospace](https://twitter.com/SaturnAerospace) |
-| 💬 Discord | [Join the community](https://discord.gg/v4NT7Eck83) |
-
 ## Join the journey
 
 Whether you’re here to build, learn, collaborate, or simply follow along, there’s a place for you in mission control.
@@ -48,12 +40,3 @@ Whether you’re here to build, learn, collaborate, or simply follow along, ther
 <div align="center">
 
 **Reach farther. Build boldly. Explore together.**
-
-<a href="https://www.saturnaero.space">
-  <img src="https://img.shields.io/badge/EXPLORE_THE_WEBSITE-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore the website">
-</a>
-<a href="https://discord.gg/v4NT7Eck83">
-  <img src="https://img.shields.io/badge/JOIN_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
-</a>
-
-</div>
